@@ -1,0 +1,95 @@
+{
+  "status": "FEASIBLE",
+  "start_city": "Bratislava",
+  "number_of_cities": 141,
+  "population_threshold_exclusive": 50000,
+  "number_of_major_cities": 11,
+  "spacing_tolerance_percent": 20.0,
+  "total_distance_km": 3624.361,
+  "closing_leg_km": 17.136,
+  "best_bound_km": 2793.239,
+  "relative_gap_percent": 22.931545726267334,
+  "wall_time_seconds": 3604.0447548,
+  "model_build_seconds": 1.5588371000485495,
+  "heuristic_distance_km": 4593.882,
+  "heuristic_hint_used": true,
+  "major_city_gaps": [
+    {
+      "from": "Bratislava",
+      "to": "Nitra",
+      "distance_km": 369.026,
+      "ideal_distance_km": 329.4873636363636,
+      "deviation_percent": 12.000046352998496
+    },
+    {
+      "from": "Nitra",
+      "to": "Trenčín",
+      "distance_km": 278.132,
+      "ideal_distance_km": 329.4873636363636,
+      "deviation_percent": -15.58644406558839
+    },
+    {
+      "from": "Trenčín",
+      "to": "Martin",
+      "distance_km": 268.214,
+      "ideal_distance_km": 329.4873636363636,
+      "deviation_percent": -18.5965746789572
+    },
+    {
+      "from": "Martin",
+      "to": "Žilina",
+      "distance_km": 274.79,
+      "ideal_distance_km": 329.4873636363636,
+      "deviation_percent": -16.6007470006437
+    },
+    {
+      "from": "Žilina",
+      "to": "Prievidza",
+      "distance_km": 305.882,
+      "ideal_distance_km": 329.4873636363636,
+      "deviation_percent": -7.164269784384059
+    },
+    {
+      "from": "Prievidza",
+      "to": "Poprad",
+      "distance_km": 395.382,
+      "ideal_distance_km": 329.4873636363636,
+      "deviation_percent": 19.999139158599256
+    },
+    {
+      "from": "Poprad",
+      "to": "Prešov",
+      "distance_km": 381.377,
+      "ideal_distance_km": 329.4873636363636,
+      "deviation_percent": 15.748596787130186
+    },
+    {
+      "from": "Prešov",
+      "to": "Košice",
+      "distance_km": 353.375,
+      "ideal_distance_km": 329.4873636363636,
+      "deviation_percent": 7.249940058399251
+    },
+    {
+      "from": "Košice",
+      "to": "Banská Bystrica",
+      "distance_km": 392.376,
+      "ideal_distance_km": 329.4873636363636,
+      "deviation_percent": 19.086812820246113
+    },
+    {
+      "from": "Banská Bystrica",
+      "to": "Trnava",
+      "distance_km": 322.931,
+      "ideal_distance_km": 329.4873636363636,
+      "deviation_percent": -1.9898680070776664
+    },
+    {
+      "from": "Trnava",
+      "to": "Bratislava",
+      "distance_km": 282.876,
+      "ideal_distance_km": 329.4873636363636,
+      "deviation_percent": -14.14663164072233
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+﻿sequence,city,population,major_city,previous_city,leg_from_previous_km,cumulative_from_start_km
+1,Bratislava,432801,True,,0.0,0.0
+2,Šamorín,12736,False,Bratislava,23.236,23.236
+3,Dunajská Streda,23419,False,Šamorín,23.993,47.229
+4,Gabčíkovo,5212,False,Dunajská Streda,12.909,60.138
+5,Veľký Meder,8888,False,Gabčíkovo,19.767,79.905
+6,Kolárovo,10765,False,Veľký Meder,23.486,103.391
+7,Nesvady,5034,False,Kolárovo,11.964,115.355
+8,Hurbanovo,8118,False,Nesvady,10.139,125.494
+9,Komárno,36066,False,Hurbanovo,16.542,142.036
+10,Štúrovo,10901,False,Komárno,48.491,190.527
+11,Želiezovce,7471,False,Štúrovo,31.303,221.83
+12,Šahy,7949,False,Želiezovce,35.607,257.437
+13,Dudince,1377,False,Šahy,15.499,272.936
+14,Levice,35830,False,Dudince,29.701,302.637
+15,Tlmače,4095,False,Levice,11.067,313.704
+16,Zlaté Moravce,13289,False,Tlmače,16.665,330.369
+17,Vráble,9381,False,Zlaté Moravce,18.685,349.054
+18,Nitra,84444,True,Vráble,19.972,369.026
+19,Šurany,10445,False,Nitra,29.172,398.198
+20,Nové Zámky,40840,False,Šurany,13.086,411.284
+21,Šaľa,24099,False,Nové Zámky,33.366,444.65
+22,Galanta,15886,False,Šaľa,12.628,457.278
+23,Sládkovičovo,5741,False,Galanta,7.625,464.903
+24,Sereď,17045,False,Sládkovičovo,11.947,476.85
+25,Leopoldov,4102,False,Sereď,18.805,495.655
+26,Piešťany,29587,False,Leopoldov,19.127,514.782
+27,Vrbové,6272,False,Piešťany,10.455,525.237
+28,Myjava,12652,False,Vrbové,22.399,547.636
+29,Stará Turá,9842,False,Myjava,11.964,559.6
+30,Nové Mesto nad Váhom,20505,False,Stará Turá,11.986,571.586
+31,Bánovce nad Bebravou,20592,False,Nové Mesto nad Váhom,46.682,618.268
+32,Trenčín,56759,True,Bánovce nad Bebravou,28.89,647.158
+33,Trenčianske Teplice,4125,False,Trenčín,13.728,660.886
+34,Nová Dubnica,11932,False,Trenčianske Teplice,6.96,667.846
+35,Nemšová,6328,False,Nová Dubnica,6.672,674.518
+36,Dubnica nad Váhom,25263,False,Nemšová,4.824,679.342
+37,Púchov,18592,False,Dubnica nad Váhom,25.322,704.664
+38,Považská Bystrica,41936,False,Púchov,15.316,719.98
+39,Liptovský Hrádok,7729,False,Považská Bystrica,118.975,838.955
+40,Liptovský Mikuláš,32748,False,Liptovský Hrádok,10.626,849.581
+41,Ružomberok,29793,False,Liptovský Mikuláš,25.506,875.087
+42,Turany,4364,False,Ružomberok,28.892,903.979
+43,Martin,58794,True,Turany,11.393,915.372
+44,Dolný Kubín,19747,False,Martin,38.883,954.255
+45,Námestovo,8123,False,Dolný Kubín,32.592,986.847
+46,Čadca,24315,False,Námestovo,68.034,1054.881
+47,Turzovka,7754,False,Čadca,14.429,1069.31
+48,Bytča,11600,False,Turzovka,25.935,1095.245
+49,Ilava,5503,False,Bytča,40.27,1135.515
+50,Žilina,81494,True,Ilava,54.647,1190.162
+51,Kysucké Nové Mesto,15132,False,Žilina,10.468,1200.63
+52,Krásno nad Kysucou,6790,False,Kysucké Nové Mesto,12.546,1213.176
+53,Trstená,7537,False,Krásno nad Kysucou,75.616,1288.792
+54,Tvrdošín,9401,False,Trstená,5.253,1294.045
+55,Vrútky,7347,False,Tvrdošín,68.689,1362.734
+56,Rajecké Teplice,2936,False,Vrútky,31.408,1394.142
+57,Rajec,6076,False,Rajecké Teplice,6.428,1400.57
+58,Handlová,17688,False,Rajec,56.235,1456.805
+59,Bojnice,4951,False,Handlová,18.899,1475.704
+60,Nováky,4427,False,Bojnice,9.304,1485.008
+61,Prievidza,50919,True,Nováky,11.036,1496.044
+62,Turčianske Teplice,6991,False,Prievidza,35.852,1531.896
+63,Tisovec,4091,False,Turčianske Teplice,104.91,1636.806
+64,Revúca,12975,False,Tisovec,19.649,1656.455
+65,Jelšava,3152,False,Revúca,11.918,1668.373
+66,Dobšiná,5148,False,Jelšava,42.064,1710.437
+67,Kežmarok,17013,False,Dobšiná,62.002,1772.439
+68,Spišská Belá,6265,False,Kežmarok,7.073,1779.512
+69,Spišská Stará Ves,2329,False,Spišská Belá,28.9,1808.412
+70,Stará Ľubovňa,16338,False,Spišská Stará Ves,34.561,1842.973
+71,Podolínec,3243,False,Stará Ľubovňa,17.142,1860.115
+72,Poprad,54931,True,Podolínec,31.311,1891.426
+73,Vysoké Tatry,4593,False,Poprad,13.345,1904.771
+74,Svit,7474,False,Vysoké Tatry,12.194,1916.965
+75,Spišská Nová Ves,38257,False,Svit,32.391,1949.356
+76,Levoča,14716,False,Spišská Nová Ves,10.992,1960.348
+77,Spišské Podhradie,3892,False,Levoča,15.229,1975.577
+78,Spišské Vlachy,3635,False,Spišské Podhradie,7.868,1983.445
+79,Krompachy,8809,False,Spišské Vlachy,7.997,1991.442
+80,Gelnica,6157,False,Krompachy,19.48,2010.922
+81,Sabinov,12489,False,Gelnica,39.453,2050.375
+82,Lipany,6302,False,Sabinov,11.946,2062.321
+83,Bardejov,33405,False,Lipany,52.709,2115.03
+84,Svidník,12156,False,Bardejov,32.718,2147.748
+85,Medzilaborce,6586,False,Svidník,43.537,2191.285
+86,Stropkov,10833,False,Medzilaborce,31.722,2223.007
+87,Giraltovce,4166,False,Stropkov,21.68,2244.687
+88,Prešov,91498,True,Giraltovce,28.116,2272.803
+89,Veľký Šariš,4941,False,Prešov,7.126,2279.929
+90,Hanušovce nad Topľou,3712,False,Veľký Šariš,29.252,2309.181
+91,Vranov nad Topľou,23109,False,Hanušovce nad Topľou,23.866,2333.047
+92,Strážske,4579,False,Vranov nad Topľou,14.197,2347.244
+93,Snina,21167,False,Strážske,32.416,2379.66
+94,Humenné,35028,False,Snina,22.139,2401.799
+95,Michalovce,39694,False,Humenné,26.169,2427.968
+96,Sobrance,6239,False,Michalovce,20.514,2448.482
+97,Veľké Kapušany,9549,False,Sobrance,33.138,2481.62
+98,Kráľovský Chlmec,7862,False,Veľké Kapušany,18.192,2499.812
+99,Čierna nad Tisou,4162,False,Kráľovský Chlmec,12.025,2511.837
+100,Trebišov,23305,False,Čierna nad Tisou,65.17,2577.007
+101,Sečovce,8116,False,Trebišov,11.798,2588.805
+102,Košice,238593,True,Sečovce,37.373,2626.178
+103,Medzev,3846,False,Košice,32.847,2659.025
+104,Moldava nad Bodvou,11000,False,Medzev,16.092,2675.117
+105,Rožňava,17782,False,Moldava nad Bodvou,40.937,2716.054
+106,Tornaľa,7920,False,Rožňava,33.562,2749.616
+107,Rimavská Sobota,24309,False,Tornaľa,27.126,2776.742
+108,Hnúšťa,7471,False,Rimavská Sobota,24.759,2801.501
+109,Poltár,5836,False,Hnúšťa,29.006,2830.507
+110,Fiľakovo,10342,False,Poltár,30.061,2860.568
+111,Lučenec,27690,False,Fiľakovo,15.339,2875.907
+112,Veľký Krtíš,13649,False,Lučenec,34.887,2910.794
+113,Modrý Kameň,1522,False,Veľký Krtíš,4.223,2915.017
+114,Krupina,7496,False,Modrý Kameň,35.514,2950.531
+115,Banská Štiavnica,9208,False,Krupina,20.559,2971.09
+116,Sliač,4845,False,Banská Štiavnica,32.381,3003.471
+117,Banská Bystrica,80466,True,Sliač,15.083,3018.554
+118,Brezno,22116,False,Banská Bystrica,41.954,3060.508
+119,Hriňová,7923,False,Brezno,38.776,3099.284
+120,Detva,14977,False,Hriňová,14.19,3113.474
+121,Zvolen,42778,False,Detva,25.698,3139.172
+122,Kremnica,5558,False,Zvolen,32.648,3171.82
+123,Žiar nad Hronom,17032,False,Kremnica,18.766,3190.586
+124,Žarnovica,6393,False,Žiar nad Hronom,19.238,3209.824
+125,Nová Baňa,7422,False,Žarnovica,13.006,3222.83
+126,Partizánske,24335,False,Nová Baňa,40.653,3263.483
+127,Topoľčany,28673,False,Partizánske,19.533,3283.016
+128,Hlohovec,22575,False,Topoľčany,38.174,3321.19
+129,Trnava,68038,True,Hlohovec,20.295,3341.485
+130,Senec,15750,False,Trnava,24.537,3366.022
+131,Svätý Jur,4972,False,Senec,18.437,3384.459
+132,Pezinok,21656,False,Svätý Jur,6.409,3390.868
+133,Modra,8804,False,Pezinok,6.803,3397.671
+134,Malacky,17887,False,Modra,35.466,3433.137
+135,Šaštín-Stráže,5061,False,Malacky,31.323,3464.46
+136,Gbely,5153,False,Šaštín-Stráže,10.606,3475.066
+137,Holíč,11688,False,Gbely,13.878,3488.944
+138,Skalica,14948,False,Holíč,7.235,3496.179
+139,Senica,20723,False,Skalica,23.482,3519.661
+140,Brezová pod Bradlom,5419,False,Senica,17.934,3537.595
+141,Stupava,8745,False,Brezová pod Bradlom,69.63,3607.225

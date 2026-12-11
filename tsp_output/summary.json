@@ -1,0 +1,92 @@
+{
+  "status": "FEASIBLE",
+  "start_city": "Bratislava",
+  "number_of_cities": 141,
+  "population_threshold_exclusive": 50000,
+  "number_of_major_cities": 11,
+  "spacing_tolerance_percent": 20.0,
+  "total_distance_km": 3912.388,
+  "closing_leg_km": 16.046,
+  "best_bound_km": 2794.25,
+  "relative_gap_percent": 28.579425149039412,
+  "wall_time_seconds": 12135.7395336,
+  "major_city_gaps": [
+    {
+      "from": "Bratislava",
+      "to": "Žilina",
+      "distance_km": 291.101,
+      "ideal_distance_km": 355.67163636363637,
+      "deviation_percent": -18.154564424591836
+    },
+    {
+      "from": "Žilina",
+      "to": "Banská Bystrica",
+      "distance_km": 353.162,
+      "ideal_distance_km": 355.67163636363637,
+      "deviation_percent": -0.7056048633213186
+    },
+    {
+      "from": "Banská Bystrica",
+      "to": "Trnava",
+      "distance_km": 356.803,
+      "ideal_distance_km": 355.67163636363637,
+      "deviation_percent": 0.3180921728622055
+    },
+    {
+      "from": "Trnava",
+      "to": "Nitra",
+      "distance_km": 325.609,
+      "ideal_distance_km": 355.67163636363637,
+      "deviation_percent": -8.452356974819464
+    },
+    {
+      "from": "Nitra",
+      "to": "Trenčín",
+      "distance_km": 404.98,
+      "ideal_distance_km": 355.67163636363637,
+      "deviation_percent": 13.863451170998387
+    },
+    {
+      "from": "Trenčín",
+      "to": "Prešov",
+      "distance_km": 387.3,
+      "ideal_distance_km": 355.67163636363637,
+      "deviation_percent": 8.89257404940411
+    },
+    {
+      "from": "Prešov",
+      "to": "Košice",
+      "distance_km": 373.636,
+      "ideal_distance_km": 355.67163636363637,
+      "deviation_percent": 5.050828292081455
+    },
+    {
+      "from": "Košice",
+      "to": "Poprad",
+      "distance_km": 377.439,
+      "ideal_distance_km": 355.67163636363637,
+      "deviation_percent": 6.1200729579990565
+    },
+    {
+      "from": "Poprad",
+      "to": "Martin",
+      "distance_km": 324.683,
+      "ideal_distance_km": 355.67163636363637,
+      "deviation_percent": -8.712709475645052
+    },
+    {
+      "from": "Martin",
+      "to": "Prievidza",
+      "distance_km": 416.256,
+      "ideal_distance_km": 355.67163636363637,
+      "deviation_percent": 17.03379112705592
+    },
+    {
+      "from": "Prievidza",
+      "to": "Bratislava",
+      "distance_km": 301.419,
+      "ideal_distance_km": 355.67163636363637,
+      "deviation_percent": -15.253574032023408
+    }
+  ]
+}
